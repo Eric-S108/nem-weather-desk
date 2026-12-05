@@ -1,34 +1,34 @@
 {
- "checked_at": "2026-12-04 04:08",
+ "checked_at": "2026-12-05 04:20",
  "ci": true,
- "target_day": "2026-12-05",
+ "target_day": "2026-12-06",
  "regions": {
   "NSW1": {
-   "price_lag_h": 1.1,
+   "price_lag_h": 1.3,
    "predispatch_hours": 24,
    "weather_hours": 24,
    "level": "ok"
   },
   "QLD1": {
-   "price_lag_h": 1.1,
+   "price_lag_h": 1.3,
    "predispatch_hours": 24,
    "weather_hours": 24,
    "level": "ok"
   },
   "VIC1": {
-   "price_lag_h": 1.1,
+   "price_lag_h": 1.3,
    "predispatch_hours": 24,
    "weather_hours": 24,
    "level": "ok"
   },
   "SA1": {
-   "price_lag_h": 1.1,
+   "price_lag_h": 1.3,
    "predispatch_hours": 24,
    "weather_hours": 24,
    "level": "ok"
   },
   "TAS1": {
-   "price_lag_h": 1.1,
+   "price_lag_h": 1.3,
    "predispatch_hours": 24,
    "weather_hours": 24,
    "level": "ok"
@@ -36,11 +36,10 @@
  },
  "level": "ok",
  "notes": [
-  "最近 14 天没出信号的日子 2 个"
+  "最近 14 天没出信号的日子 1 个"
  ],
  "gap_days": [],
  "missed_days": [
-  "2026-11-21",
   "2026-12-03"
  ]
 }
