@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-07 04:16",
+ "checked_at": "2026-12-08 08:16",
  "ci": true,
- "target_day": "2026-12-08",
+ "target_day": "2026-12-09",
  "regions": {
   "NSW1": {
    "price_lag_h": 1.3,
