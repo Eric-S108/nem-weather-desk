@@ -1,34 +1,34 @@
 {
- "checked_at": "2026-12-08 08:16",
+ "checked_at": "2026-12-09 07:43",
  "ci": true,
- "target_day": "2026-12-09",
+ "target_day": "2026-12-10",
  "regions": {
   "NSW1": {
-   "price_lag_h": 1.3,
+   "price_lag_h": 1.7,
    "predispatch_hours": 24,
    "weather_hours": 24,
    "level": "ok"
   },
   "QLD1": {
-   "price_lag_h": 1.3,
+   "price_lag_h": 1.7,
    "predispatch_hours": 24,
    "weather_hours": 24,
    "level": "ok"
   },
   "VIC1": {
-   "price_lag_h": 1.3,
+   "price_lag_h": 1.7,
    "predispatch_hours": 24,
    "weather_hours": 24,
    "level": "ok"
   },
   "SA1": {
-   "price_lag_h": 1.3,
+   "price_lag_h": 1.7,
    "predispatch_hours": 24,
    "weather_hours": 24,
    "level": "ok"
   },
   "TAS1": {
-   "price_lag_h": 1.3,
+   "price_lag_h": 1.7,
    "predispatch_hours": 24,
    "weather_hours": 24,
    "level": "ok"
